@@ -1,5 +1,7 @@
 # Building a React Movie App — Step-by-Step Guide
 
+> **Note:** The `.env` files are included in this repository for educational purposes, so you can see an example of the environment configuration. In a real-world project, `.env` files should be added to `.gitignore` and never committed to version control, as they may contain sensitive information (API keys, secrets, passwords, etc.).
+
 ---
 
 ## Table of Contents
