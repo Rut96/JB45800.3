@@ -1,0 +1,12 @@
+.Footer {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;	
+    border-top: 1px solid #444;
+}
+
+
+.Footer p {
+    margin: 0;
+}

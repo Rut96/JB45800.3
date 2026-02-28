@@ -1,0 +1,20 @@
+.Navbar {
+	display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    background-color: #333;
+    border-bottom: 1px solid #444;
+}
+
+.Navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.Navbar a:hover {
+    color: #ccc;
+}
+
+.Navbar a.active {
+    color: #ff6347;
+}

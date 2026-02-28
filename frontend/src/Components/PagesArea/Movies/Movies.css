@@ -1,0 +1,72 @@
+.Movies {
+    padding: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Filter bar */
+.Movies .filter-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.Movies .filter-bar input,
+.Movies .filter-bar select {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.Movies .filter-bar input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.Movies .filter-bar select {
+    min-width: 160px;
+    cursor: pointer;
+}
+
+.Movies .filter-bar input::placeholder {
+    color: #777;
+}
+
+.Movies .filter-bar input:focus,
+.Movies .filter-bar select:focus {
+    border-color: #ff6347;
+}
+
+.Movies .filter-bar button {
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.Movies .filter-bar button:hover {
+    background-color: #e5533d;
+}
+
+.Movies .filter-bar button:active {
+    transform: scale(0.97);
+}
+
+/* Movies grid */
+.Movies .movies-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
